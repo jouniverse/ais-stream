@@ -1,0 +1,24 @@
+{
+  "name": "ais-stream-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AIS Stream demo — proxy + Vite client",
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node src/server/index.mjs",
+    "dev:client": "npm run dev --prefix src/client",
+    "build": "npm run build --prefix src/client",
+    "preview": "npm run preview --prefix src/client",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.0",
+    "ws": "^8.20.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

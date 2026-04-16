@@ -1,0 +1,26 @@
+.vscode/
+.cursor/
+
+# Development folders
+freezer/
+notes/
+imgs/extra-imgs/
+
+# Python virtual environment
+venv/
+
+# OS files
+.DS_Store
+
+# Environment files
+.env
+src/.env
+src/client/.env
+
+# Node modules
+node_modules/
+src/client/node_modules/
+src/client/dist/
+
+# Cesium dev symlinks (regenerated from node_modules)
+src/client/public/cesium/
